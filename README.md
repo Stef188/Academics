@@ -10,12 +10,13 @@ These modules come from the **MH306 Robotics and Intelligent Devices** course at
 - [Robotics Course Overview](https://www.maynoothuniversity.ie/study-maynooth/find-course/robotics)
 - [Module Descriptors](https://www.maynoothuniversity.ie/electronic-engineering/current-students/module-descriptors)
 
-## Modules (Year 1 & Year 2)
+## Modules 
 
+## First Year
 - Differential Calculus
 - Electronic Engineering Fundamentals
 - Integral Calculus
-- Introduction to Programming 1
+- Introduction to Programming 1 
 - Introduction to Programming 2
 - Introduction to Systems and Control
 - Linear Algebra 1
@@ -23,6 +24,8 @@ These modules come from the **MH306 Robotics and Intelligent Devices** course at
 - Project Based Learning 1
 - Robotics and Control PBL Project
 - Statics and Dynamics
+
+## Second Year
 - Algorithms & Data Structures 1
 - Algorithms & Data Structures 2
 - Computing for Engineers
@@ -35,35 +38,41 @@ These modules come from the **MH306 Robotics and Intelligent Devices** course at
 - System Dynamics & Control
 - System Dynamics and Control PBL Project
 
-
+## Third Year
+- Industrial Work Placement
+- Probability & Statistics
+- Realtime & Embedded Systems
+- Robotics & Automation
+- Robotics & Intelligent Devices For Society Project
+- Software Engineering
 
 ## Projects
 
 
-Auto-Focus Lens System | MATLAB, Simulink, System Dynamics 2025 – 2026
+## Auto-Focus Lens System | MATLAB, Simulink, System Dynamics 2025 – 2026
 
 • Modelled and Simulated an auto-focus lens system based on a Rack and Pinion Mechanism. Two versions were created: a PD
 and full state feedback system; optimised with high tuning and Ackermann’s Formula.
 
 
-Gesture Recognition System | Python, MediaPipe, OpenCV, Raspberry Pi 5 2025 – 2026
+## Gesture Recognition System | Python, MediaPipe, OpenCV, Raspberry Pi 5 2025 – 2026
 
 • Developed a machine learning gesture control system on Raspberry Pi 5 using MediaPipe hand detection.
 • Implemented real-time gesture recognition for UI interaction and device control.
 
 
-PID Controlled Robot | C/C++, Arduino, MATLAB Simulation 2024
+## PID Controlled Robot | C/C++, Arduino, MATLAB Simulation 2024
 
 • Designed and implemented a PID control system for an autonomous mobile robot based on object tracking.
 • Integrated ultrasonic sensors for obstacle detection and autonomous navigation.
 
 
-PCB Design – 0–5V Voltmeter | EasyEDA, SPICE, EagleCAD 2024
+## PCB Design – 0–5V Voltmeter | EasyEDA, SPICE, EagleCAD 2024
 
 • Designed and simulated an analog voltmeter circuit with 0–5V measurement range using SPICE simulation.
 
 
-CAD Design – PC Mouse Box | SolidWorks, Onshape, FreeCAD 2024
+## CAD Design – PC Mouse Box | SolidWorks, Onshape, FreeCAD 2024
 
 • Designed and manufactured a parametric PC mouse storage box in CAD, including lid and internal supports, optimized for 3D
 printing tolerances
