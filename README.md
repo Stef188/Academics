@@ -16,37 +16,41 @@ These modules come from the **MH306 Robotics and Intelligent Devices** course at
 - Differential Calculus
 - Electronic Engineering Fundamentals
 - Integral Calculus
-- Introduction to Programming 1 
-- Introduction to Programming 2
-- Introduction to Systems and Control
+- Introduction to Programming 1 (OOP in Python and Java)
+- Introduction to Programming 2 (more Java)
+- Introduction to Systems and Control (MATLAB)
 - Linear Algebra 1
-- Physics for Engineers 2
-- Project Based Learning 1
-- Robotics and Control PBL Project
+- Physics for Engineers 2 (experimental physics: light and lenses, sound, vibrations and radiation labs)
+- Project Based Learning 1 (CAD mouse box, 0-5V voltmeter PCB)
+- Robotics and Control PBL Project (two PID-controlled Makeblock robots, leader and follower: object tracking, obstacle avoidance, speed matching)
 - Statics and Dynamics
 
 ## Second Year
 - Algorithms & Data Structures 1
 - Algorithms & Data Structures 2
-- Computing for Engineers
+- Computing for Engineers (C with Arduino and SparkFun labs: smart traffic lights, a two-wheeled autonomous robot reacting to distance and light)
 - Differential Equations and Transform Methods
-- Digital and Analogue Electronics
-- Intelligent Systems Project
-- Object-Oriented Programming
-- Operating Systems
-- Communications and Concurrency
+- Digital and Analogue Electronics (lab work on ICs)
+- Intelligent Systems Project (hand-gesture recognition for HCI: embedded machine learning and computer vision on a Raspberry Pi 5)
+- Object-Oriented Programming (C++)
+- Operating Systems, Communications and Concurrency
 - System Dynamics & Control
-- System Dynamics and Control PBL Project
+- System Dynamics and Control PBL Project (auto-focus lens system, optimised with high tuning and Ackermann's formula)
 
 ## Third Year
 - Industrial Work Placement
 - Probability & Statistics
-- Realtime & Embedded Systems
-- Robotics & Automation
-- Robotics & Intelligent Devices For Society Project
-- Software Engineering
+- Realtime & Embedded Systems (C++ on PIC and expansion MCUs and modules, MPLAB X IDE)
+- Robotics & Automation (ROS 2)
+- Robotics & Intelligent Devices For Society Project (autonomous unmanned surface vessel collecting rubbish from water: vision and navigation)
+- Software Engineering (C++ on RoboCup library and framework labs)
 
 ## Projects
+
+
+## Autonomous Waste-Collection USV | Vision, Navigation, Embedded Systems 2026 – Present
+
+• Leading the embedded systems and autonomy stack of an unmanned surface vessel that collects floating rubbish.
 
 
 ## Auto-Focus Lens System | MATLAB, Simulink, System Dynamics 2025 – 2026
@@ -81,5 +85,7 @@ printing tolerances
 ## Memberships
 
 
-Vice Chair of <a href=https://edu.ieee.org/ie-maynooth/>IEEE MU Student Branch, member of RAS Chapter</a> , <a href = https://www.engineersireland.ie/>Engineers Ireland </a>, <a href= https://mulife.ie/society/engineering-robotics>MU Engineering and Robotics Society - currently the Events Officer</a>
+Former Vice Chair of <a href=https://edu.ieee.org/ie-maynooth/>IEEE MU Student Branch, member of RAS Chapter</a> , <a href = https://www.engineersireland.ie/>Engineers Ireland </a>, <a href= https://mulife.ie/society/engineering-robotics>MU Engineering and Robotics Society - currently Committee Advisor</a>
 
+
+More photos, videos and write-ups: [raresstefan.com](https://raresstefan.com)
